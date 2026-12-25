@@ -16,7 +16,7 @@
     "fontello-cli": "^0.4.0",
     "postcss-cli": "^5.0.0",
     "postcss-import": "^11.1.0",
-    "precss": "^3.1.2",
+    "precss": "^4.0.0",
     "prettier": "^1.11.1",
     "pug-cli": "^1.0.0-alpha6",
     "reset-css": "^3.0.0",
